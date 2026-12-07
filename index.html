@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarRentalBuzz - Affordable Car Rental</title>
+  <meta name="description" content="Affordable, trusted car rental services across the USA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html"><img src="assets/logo.png" alt="CarRentalBuzz"></a>
+    <nav class="nav-links" id="navLinks">
+      <a class="active" href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="vehicles.html">Vehicles</a>
+      <a href="book-cars.html">Book Cars</a>
+      <a href="about-us.html">About Us</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <a class="contact-info" href="tel:19252981016">
+      <span class="phone-icon"><i class="fa-solid fa-phone"></i></span>
+      <span class="phone-text"><small>24/7 Helpline</small><strong>1-925-298-1016</strong></span>
+    </a>
+    <button class="hamburger" id="menuButton" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-text">
+          <h1>Affordable Cars.<br>Trusted Service.</h1>
+          <p>Premium car rentals across the USA — simple, transparent and stress-free.</p>
+          <span class="hero-badge"><i class="fa-solid fa-shield-halved"></i> 1000+ Verified Vehicles &nbsp;|&nbsp; <i class="fa-solid fa-headset"></i> 24/7 Support</span>
+        </div>
+        <form class="booking-card">
+          <div class="booking-card-header">
+            <i class="fa-solid fa-car"></i>
+            <span>Book Your Ride — Quick &amp; Easy</span>
+          </div>
+          <div class="booking-card-body">
+            <p class="form-section-label"><i class="fa-solid fa-location-dot"></i> Locations</p>
+            <div class="form-row location-row">
+              <label class="input-box location-box">
+                <i class="fa-solid fa-circle-dot"></i>
+                <span class="field-content"><span>Pick-up Location</span><input type="text" placeholder="City, Airport or Address"></span>
+              </label>
+            </div>
+            <div class="form-row location-row">
+              <label class="input-box location-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span class="field-content"><span>Drop-off Location</span><input type="text" placeholder="City, Airport or Address"></span>
+              </label>
+            </div>
+            <p class="form-section-label"><i class="fa-solid fa-calendar-days"></i> Date &amp; Time</p>
+            <div class="form-row four-cols">
+              <label class="input-box"><i class="fa-solid fa-calendar-days"></i><span class="field-content"><span>Pick-up Date</span><input type="date" value="2026-12-05"></span></label>
+              <label class="input-box"><i class="fa-regular fa-clock"></i><span class="field-content"><span>Pick-up Time</span><input type="time" value="12:00"></span></label>
+              <label class="input-box"><i class="fa-solid fa-calendar-check"></i><span class="field-content"><span>Drop-off Date</span><input type="date" value="2026-12-12"></span></label>
+              <label class="input-box"><i class="fa-regular fa-clock"></i><span class="field-content"><span>Drop-off Time</span><input type="time" value="12:00"></span></label>
+            </div>
+            <p class="form-section-label"><i class="fa-solid fa-user"></i> Your Details</p>
+            <div class="form-row contact-row">
+              <label class="input-box"><i class="fa-regular fa-envelope"></i><span class="field-content"><input type="email" placeholder="Enter Email ID"></span></label>
+              <label class="input-box"><i class="fa-regular fa-user"></i><span class="field-content"><input type="text" placeholder="Enter Name"></span></label>
+              <label class="input-box"><i class="fa-solid fa-phone"></i><span class="field-content"><input type="tel" placeholder="Phone Number"></span></label>
+              <button type="submit" class="quote-button"><i class="fa-solid fa-headset"></i> Get Instant Help</button>
+            </div>
+            <label class="consent"><input type="checkbox"> <span>🔒 100% Safe. No purchase required. I agree to provide my phone number and to be contacted. Your privacy is respected. <a href="terms-and-conditions.html">Terms of Service</a></span></label>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits-grid">
+        <article><i class="fa-solid fa-car"></i><div><h3>Wide selection</h3><p>1000+ Cars to choose from</p></div></article>
+        <article><i class="fa-solid fa-tags"></i><div><h3>Best prices</h3><p>Competitive &amp; transparent</p></div></article>
+        <article><i class="fa-solid fa-shield-halved"></i><div><h3>Trusted dealers</h3><p>Verified &amp; reliable sellers</p></div></article>
+        <article><i class="fa-solid fa-headset"></i><div><h3>24/7 Support</h3><p>We're here to help you</p></div></article>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <header class="section-header"><span class="eyebrow">What We Offer</span><h2>Services we're providing to customers</h2><p>Reliable, safe &amp; premium car rental solutions for every occasion and need.</p></header>
+        <div class="service-grid">
+          <article class="service-card"><img src="assets/Corporate.webp" alt="Corporate car rental"><b>01</b><div><h3>Corporate Car Rental</h3><p>Enjoy premium vehicles, flexible plans, and timely service every time.</p><a href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="service-card"><img src="assets/Driver.webp" alt="Car rental with driver"><b>02</b><div><h3>Car Rental With Driver</h3><p>Perfect for business meetings, airport transfers and city travel.</p><a href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="service-card"><img src="assets/airport.webp" alt="Airport transfer"><b>03</b><div><h3>Airport Transfer</h3><p>Fast and reliable airport pickup and drop services.</p><a href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="service-card"><img src="assets/safe_car.webp" alt="Fleet leasing"><b>04</b><div><h3>Fleet Leasing</h3><p>Flexible long-term and short-term vehicle leasing solutions.</p><a href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="vehicles section" id="vehicles">
+      <div class="container">
+        <header class="section-header"><span class="eyebrow">Choose Your Ride</span><h2>Find The Perfect Vehicle</h2><p>Premium vehicles for every journey, occasion and budget.</p></header>
+        <div class="vehicle-grid">
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Pickup.webp" alt="Pickup truck"></div><h3>Pickup Trucks</h3><p>Strong &amp; reliable for heavy-duty work &amp; travel</p><ul><li><i class="fa-solid fa-user-group"></i> 2–5 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Manual Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Convertible.webp" alt="Convertible car"></div><h3>Convertible Cars</h3><p>Enjoy open-roof driving with stunning views</p><ul><li><i class="fa-solid fa-user-group"></i> 2–4 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Auto Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/SUVfamy.webp" alt="SUV"></div><h3>SUV / Family Cars</h3><p>Spacious &amp; comfortable for family trips</p><ul><li><i class="fa-solid fa-user-group"></i> 7 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Auto Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Luxurycars.webp" alt="Luxury car"></div><h3>Luxury Cars</h3><p>Travel in luxury &amp; style</p><ul><li><i class="fa-solid fa-user-group"></i> 4 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Auto Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Vansprmium.webp" alt="Premium van"></div><h3>Premium Vans</h3><p>Ideal for group travel &amp; tours</p><ul><li><i class="fa-solid fa-user-group"></i> 12 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Manual Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Economyvsb.webp" alt="Economy car"></div><h3>Economy Cars</h3><p>Perfect for city rides &amp; daily travel</p><ul><li><i class="fa-solid fa-user-group"></i> 4 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Manual Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/CompactCars.webp" alt="Compact car"></div><h3>Compact Cars</h3><p>Easy to drive &amp; perfect for tight city spaces</p><ul><li><i class="fa-solid fa-user-group"></i> 4 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Manual Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+          <article class="vehicle-card"><div class="vehicle-image"><img src="assets/Electrichrs.webp" alt="Electric car"></div><h3>Hybrid / Electric</h3><p>Eco-friendly rides with advanced technology</p><ul><li><i class="fa-solid fa-user-group"></i> 4–5 Seats</li><li><i class="fa-solid fa-snowflake"></i> AC Cooling</li><li><i class="fa-solid fa-gears"></i> Auto Drive</li><li><i class="fa-solid fa-headset"></i> 24/7 Support</li></ul><a href="tel:19252981016">Book On Call</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="container">
+        <header class="section-header"><span class="eyebrow">Easy &amp; Simple</span><h2>Car Rental Process</h2><p>Four simple steps to get your perfect rental car</p></header>
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-icon"><i class="fa-solid fa-car-side"></i></div>
+            <div class="process-step">01</div>
+            <img src="assets/find_car.webp" alt="Choose a car">
+            <h3>Choose a Car</h3>
+            <p>Browse our wide range of vehicles and select the perfect one for your trip.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <div class="process-step">02</div>
+            <img src="assets/price_list.webp" alt="Get a Quote">
+            <h3>Get a Quote</h3>
+            <p>Fill the form and get your best price instantly.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="process-step">03</div>
+            <img src="assets/calendar_offer.webp" alt="Confirm Booking">
+            <h3>Confirm Booking</h3>
+            <p>Review the quote and confirm your booking easily.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-icon"><i class="fa-solid fa-key"></i></div>
+            <div class="process-step">04</div>
+            <img src="assets/car_key.webp" alt="Enjoy Your Ride">
+            <h3>Enjoy Your Ride</h3>
+            <p>Pick up your car and enjoy a smooth journey.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="eyebrow">Who We Are</span>
+          <h2>Your Trusted Source for Affordable Car Rental Deals Across the USA</h2>
+          <p>We are more than just a car rental comparison platform — we are a dedicated team of travel professionals committed to making car rentals simple, transparent, and stress-free.</p>
+          <p>At <strong>www.carrentalbuzz.com</strong>, our mission is to build a trustworthy, customer-focused platform where travelers find great deals with clear pricing and no hidden fees.</p>
+          <div class="about-stats">
+            <div class="about-stat"><i class="fa-solid fa-car"></i><strong>1000+</strong><span>Vehicles</span></div>
+            <div class="about-stat"><i class="fa-solid fa-map-location-dot"></i><strong>50+</strong><span>Cities</span></div>
+            <div class="about-stat"><i class="fa-solid fa-users"></i><strong>10K+</strong><span>Happy Customers</span></div>
+            <div class="about-stat"><i class="fa-solid fa-star"></i><strong>4.9</strong><span>Rating</span></div>
+          </div>
+          <div class="about-features">
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> No Hidden Fees</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> 24/7 Support</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Verified Dealers</div>
+            <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Instant Booking</div>
+          </div>
+          <a class="outline-button" href="about-us.html">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="about-image-wrap">
+          <img src="assets/carImgs.jpg" alt="Car rental experience">
+          <div class="about-badge"><i class="fa-solid fa-shield-halved"></i><span>100% Trusted<br>Platform</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="container">
+        <header class="section-header"><span class="eyebrow">Need Help?</span><h2>Frequently Asked Questions</h2></header>
+        <div class="faq-list">
+          <details open><summary>What documents are required to rent a car?</summary><p>You'll need a valid driver's license and a major credit or debit card in your name. International travelers may also need a passport and International Driving Permit.</p></details>
+          <details><summary>What is the minimum age to rent a car?</summary><p>Generally, the minimum age is 21. Drivers between 21 and 24 may be subject to a young driver fee.</p></details>
+          <details><summary>Can I reserve a rental car for someone else?</summary><p>Yes, but the primary driver must present their own valid driver's license and credit card at pickup.</p></details>
+          <details><summary>How can I get the best car rental deal?</summary><p>Book in advance, compare prices, avoid airport fees when possible, and check for promotions.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img src="assets/logoFooter.png" alt="CarRentalBuzz">
+          <p>Simple, transparent and personalized car rental solutions across the USA.</p>
+          <div class="footer-contact-info">
+            <div><i class="fa-solid fa-location-dot"></i><span>4 shorecrest drive, Tomsriver, New Jersey 08753</span></div>
+            <div><i class="fa-regular fa-clock"></i><span>Hours: 8:00 – 17:00, Mon – Sat</span></div>
+            <div><i class="fa-regular fa-envelope"></i><a href="mailto:support@carrentalbuzz.com">support@carrentalbuzz.com</a></div>
+          </div>
+        </div>
+        <!-- Help Links -->
+        <div>
+          <h3>Help</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="sitemap.html">SiteMap</a></li>
+          </ul>
+        </div>
+        <!-- Legal Links -->
+        <div>
+          <h3>Legal</h3>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund-policy.html">Refund Policy</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="data-protection.html">Data Protection Policy</a></li>
+          </ul>
+        </div>
+        <!-- Call CTA -->
+        <div>
+          <h3>Need Help? Call Us</h3>
+          <a class="footer-call" href="tel:19252981016">
+            <i class="fa-solid fa-phone"></i>
+            <span>1-925-298-1016</span>
+          </a>
+          <p class="footer-call-note">Available Mon – Sat, 8AM to 5PM</p>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <p><strong>carrentalbuzz.com</strong> is a trusted car rental booking support platform, with its principal business office located at 4 shorecrest drive, Tomsriver, New Jersey 08753. We are an independent travel assistance and car rental booking support platform. We are not a direct car rental provider, fleet owner, or the official representative, partner, or agent of any airline, car rental company, hotel chain, or travel brand unless expressly stated. All third-party trademarks, logos, trade names, and brand names displayed on this website are the property of their respective owners and are used solely for identification and descriptive purposes. Their use does not imply any affiliation, sponsorship, endorsement, or partnership with CarRentalBuzz. Submitting an inquiry or booking request through this website does not guarantee vehicle availability, pricing, reservation confirmation, or the provision of any travel-related service. Availability, rates, and service details are subject to change and may vary depending on the applicable service provider. By accessing or using this website, you acknowledge and agree to our <a href="terms-and-conditions.html">Terms &amp; Conditions</a>, <a href="privacy-policy.html">Privacy Policy</a>, and any applicable service disclosures. For customer support or business inquiries, please use the contact information provided on this website.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CarRentalBuzz Inc. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+          <a href="cookie-policy.html">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
