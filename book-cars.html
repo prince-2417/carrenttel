@@ -4,232 +4,503 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Book Cars - CarRentalBuzz</title>
-  <meta name="description" content="Find affordable car rentals across top US destinations including New York, Los Angeles, Chicago, Miami, Dallas, Orlando, Las Vegas, and San Francisco.">
+  <meta name="description" content="Book affordable, reliable rental cars across the USA with CarRentalBuzz. Compare SUVs, luxury cars, vans, economy rides, and check availability instantly.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="book-cars.css">
 </head>
 <body>
-  <header class="navbar">
-    <a class="logo" href="index.html"><img src="assets/logo.png" alt="CarRentalBuzz"></a>
-    <nav class="nav-links" id="navLinks">
+  <header class="bc-navbar">
+    <a class="bc-logo" href="index.html"><img src="assets/logo.png" alt="CarRentalBuzz"></a>
+    <nav class="bc-nav-links" id="navLinks">
       <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="vehicles.html">Vehicles</a>
-      <a class="active" href="book-cars.html">Book Cars</a>
       <a href="about-us.html">About Us</a>
-      <a href="faq.html">FAQ</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="book-cars.html">Book Cars</a>
+      <a href="vehicles.html">Vehicles</a>
+      <a href="contact-us.html">Contact Us</a>
     </nav>
-    <a class="contact-info" href="tel:19252981016">
-      <span class="phone-icon"><i class="fa-solid fa-phone"></i></span>
-      <span class="phone-text"><small>24/7 Helpline</small><strong>1-925-298-1016</strong></span>
+    <a class="bc-contact-info" href="tel:19252981016">
+      <span class="bc-phone-icon"><i class="fa-solid fa-phone"></i></span>
+      <span class="bc-phone-text"><small>24/7 Helpline</small><strong>x-xxx-xxx-xxxx</strong></span>
     </a>
-    <button class="hamburger" id="menuButton" aria-label="Menu" aria-expanded="false">
+    <button class="bc-hamburger" id="menuButton" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <div class="page-breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Book Cars</span></div>
-        <h1>Find the Perfect Car for Your Next Journey</h1>
-        <p>Discover affordable and reliable car rental options for business travel, family vacations, weekend getaways, or airport pickups across the USA.</p>
+    <section class="bc-hero">
+      <div class="bc-hero-overlay"></div>
+      <div class="bc-container bc-hero-inner">
+        <h1 class="bc-hero-title">Affordable Cars. Trusted Service</h1>
+
+        <form class="bc-booking-card" id="bcBookingForm">
+          <div class="bc-form-grid-top">
+            <label class="bc-input-box">
+              <span class="bc-float-label">Pick-up Location</span>
+              <i class="fa-solid fa-location-dot"></i>
+              <span class="bc-field-content"><input type="text" required placeholder="City, Airport or Address"></span>
+            </label>
+            <label class="bc-input-box">
+              <span class="bc-float-label">Drop-off Location</span>
+              <i class="fa-solid fa-location-dot"></i>
+              <span class="bc-field-content"><input type="text" required placeholder="City, Airport or Address"></span>
+            </label>
+            <label class="bc-input-box">
+              <span class="bc-float-label">Pick-up Date</span>
+              <i class="fa-regular fa-calendar"></i>
+              <span class="bc-field-content"><input type="date" value="2026-12-08" required></span>
+            </label>
+            <label class="bc-input-box">
+              <span class="bc-float-label">Pick-up Time</span>
+              <i class="fa-regular fa-clock"></i>
+              <span class="bc-field-content">
+                <select aria-label="Pick-up Time">
+                  <option selected>12:00 AM</option>
+                  <option>06:00 AM</option>
+                  <option>08:00 AM</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>01:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>04:00 PM</option>
+                  <option>05:00 PM</option>
+                  <option>06:00 PM</option>
+                  <option>08:00 PM</option>
+                  <option>10:00 PM</option>
+                </select>
+              </span>
+            </label>
+            <label class="bc-input-box">
+              <span class="bc-float-label">Drop-off Date</span>
+              <i class="fa-regular fa-calendar"></i>
+              <span class="bc-field-content"><input type="date" value="2026-12-15" required></span>
+            </label>
+            <label class="bc-input-box">
+              <span class="bc-float-label">Drop-off Time</span>
+              <i class="fa-regular fa-clock"></i>
+              <span class="bc-field-content">
+                <select aria-label="Drop-off Time">
+                  <option selected>12:00 AM</option>
+                  <option>06:00 AM</option>
+                  <option>08:00 AM</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>01:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>04:00 PM</option>
+                  <option>05:00 PM</option>
+                  <option>06:00 PM</option>
+                  <option>08:00 PM</option>
+                  <option>10:00 PM</option>
+                </select>
+              </span>
+            </label>
+          </div>
+
+          <div class="bc-form-grid-bottom">
+            <label class="bc-input-box">
+              <i class="fa-regular fa-envelope"></i>
+              <span class="bc-field-content"><input type="email" required placeholder="Enter Email ID"></span>
+            </label>
+            <label class="bc-input-box">
+              <i class="fa-regular fa-user"></i>
+              <span class="bc-field-content"><input type="text" required placeholder="Enter Name"></span>
+              <span class="bc-required-star">*</span>
+            </label>
+            <label class="bc-input-box">
+              <i class="fa-solid fa-phone"></i>
+              <span class="bc-field-content"><input type="tel" required placeholder="Phone Number"></span>
+            </label>
+            <button type="submit" class="bc-submit-btn">Check Availability <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <label class="bc-consent">
+            <input type="checkbox" checked required>
+            <span>100% Safe. No purchase required. I agree to provide my phone number and to be contacted by clicking "Get a Free Quote". Your privacy is respected. <a href="terms-and-conditions.html">Terms of Service.</a></span>
+          </label>
+          <div class="bc-form-feedback" id="bcFormFeedback" hidden>Request received! Connecting you with our booking desk — call <a href="tel:19252981016">x-xxx-xxx-xxxx</a> for immediate confirmation.</div>
+        </form>
+
+        <div class="bc-trust-bar">
+          <div class="bc-trust-item">
+            <div class="bc-trust-icon"><i class="fa-solid fa-car"></i></div>
+            <div><h3>Wide selection</h3><p>1000+ Cars to choose from</p></div>
+          </div>
+          <div class="bc-trust-item">
+            <div class="bc-trust-icon"><i class="fa-solid fa-percent"></i></div>
+            <div><h3>Best prices</h3><p>Competitive &amp; transparent</p></div>
+          </div>
+          <div class="bc-trust-item">
+            <div class="bc-trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div><h3>Trusted dealers</h3><p>Verified &amp; reliable sellers</p></div>
+          </div>
+          <div class="bc-trust-item">
+            <div class="bc-trust-icon"><i class="fa-solid fa-headset"></i></div>
+            <div><h3>24/7 Support</h3><p>We're here to help you</p></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section-white">
-      <div class="container">
-        <header class="section-header">
-          <span class="eyebrow">Freedom Starts Here</span>
-          <h2>Affordable Car Rentals</h2>
-          <p>Compare options from hatchbacks, sedans, SUVs, and luxury vehicles with clear pricing and nationwide pickup coverage.</p>
+    <section class="bc-section">
+      <div class="bc-container">
+        <header class="bc-section-head">
+          <span class="bc-eyebrow">What We Offer</span>
+          <h2>Services we're providing to customers</h2>
+          <p>Reliable, safe &amp; premium car rental solutions for every occasion and need.</p>
         </header>
-        <div class="values-grid">
-          <article class="value-card">
-            <i class="fa-solid fa-car-side"></i>
-            <h3>Wide Selection of Vehicles</h3>
-            <p>Access compact cars, family SUVs, vans, and luxury models with convenient pickup and drop-off at major airports and cities.</p>
+        <div class="bc-services-grid">
+          <article class="bc-service-card">
+            <img src="assets/Corporate.webp" alt="Corporate car rental">
+            <span class="bc-service-num">01</span>
+            <div class="bc-service-body">
+              <h3>Corporate Car Rental</h3>
+              <p>Enjoy premium vehicles, flexible plans, and timely service every time.</p>
+              <a class="bc-service-btn" href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
           </article>
-          <article class="value-card">
-            <i class="fa-solid fa-map-location-dot"></i>
-            <h3>Nationwide Coverage</h3>
-            <p>Explore flexible rental options across key travel hubs and metropolitan areas throughout the United States.</p>
+          <article class="bc-service-card">
+            <img src="assets/Driver.webp" alt="Car rental with driver">
+            <span class="bc-service-num">02</span>
+            <div class="bc-service-body">
+              <h3>Car Rental With Driver</h3>
+              <p>Perfect for business meetings, airport transfers and city travel.</p>
+              <a class="bc-service-btn" href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
           </article>
-          <article class="value-card">
-            <i class="fa-solid fa-shield-halved"></i>
-            <h3>Transparent &amp; Reliable</h3>
-            <p>Review clear pricing, flexible plans, and dedicated phone assistance at <a href="tel:19252981016">1-925-298-1016</a>.</p>
+          <article class="bc-service-card">
+            <img src="assets/airport.webp" alt="Airport transfer">
+            <span class="bc-service-num">03</span>
+            <div class="bc-service-body">
+              <h3>Airport Transfer</h3>
+              <p>Fast and reliable airport pickup and drop services across major US hubs.</p>
+              <a class="bc-service-btn" href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="bc-service-card">
+            <img src="assets/safe_car.webp" alt="Fleet leasing">
+            <span class="bc-service-num">04</span>
+            <div class="bc-service-body">
+              <h3>Fleet Leasing</h3>
+              <p>Flexible long-term and short-term vehicle leasing solutions.</p>
+              <a class="bc-service-btn" href="tel:19252981016">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-light">
-      <div class="container">
-        <header class="section-header">
-          <span class="eyebrow">Exclusive Savings</span>
-          <h2>Top Destination Car Rentals</h2>
-          <p>Travel smarter across the United States with great deals, convenient pickup locations, and reliable vehicles.</p>
+    <section class="bc-section bc-section-light">
+      <div class="bc-container">
+        <header class="bc-section-head">
+          <span class="bc-eyebrow">Choose Your Ride</span>
+          <h2>Find The Perfect Vehicle</h2>
+          <p>Premium vehicles for every journey, occasion and budget.</p>
         </header>
-        <div class="destinations-grid">
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>New York City, NY</h3>
-            <p>Ideal for city travel &amp; business trips</p>
-            <div class="dest-price">Starting at <strong>$28/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
+
+        <div class="bc-slider-wrap">
+          <button class="bc-slider-btn bc-slider-prev" id="bcSlidePrev" aria-label="Previous vehicles"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="bc-slider-viewport" id="bcSliderViewport">
+            <div class="bc-slider-track" id="bcSliderTrack">
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Luxurycars.webp" alt="Luxury Cars">
+                  <span class="bc-vehicle-tag">Luxury</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Luxury Cars</h3>
+                  <p>Travel in luxury, executive comfort &amp; style</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 4 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Auto Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Vansprmium.webp" alt="Premium Vans">
+                  <span class="bc-vehicle-tag">Premium Van</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Premium Vans</h3>
+                  <p>Ideal for group travel, events &amp; tours</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 12 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Manual Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Economyvsb.webp" alt="Economy Cars">
+                  <span class="bc-vehicle-tag">Economy</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Economy Cars</h3>
+                  <p>Perfect for city rides &amp; daily travel</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 4 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Manual Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/SUVfamy.webp" alt="SUV Family Cars">
+                  <span class="bc-vehicle-tag">SUV / Family</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>SUV / Family Cars</h3>
+                  <p>Spacious &amp; comfortable for family trips</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 7 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Auto Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Pickup.webp" alt="Pickup Trucks">
+                  <span class="bc-vehicle-tag">Pickup</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Pickup Trucks</h3>
+                  <p>Strong &amp; reliable for heavy-duty work &amp; travel</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 2–5 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Manual Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Convertible.webp" alt="Convertible Cars">
+                  <span class="bc-vehicle-tag">Convertible</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Convertible Cars</h3>
+                  <p>Enjoy open-roof driving with scenic views</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 2–4 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Auto Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/CompactCars.webp" alt="Compact Cars">
+                  <span class="bc-vehicle-tag">Compact</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Compact Cars</h3>
+                  <p>Easy to drive &amp; ideal for tight city streets</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 4 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Manual Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+
+              <article class="bc-vehicle-card">
+                <div class="bc-vehicle-media">
+                  <img src="assets/Electrichrs.webp" alt="Hybrid / Electric Cars">
+                  <span class="bc-vehicle-tag">Electric</span>
+                </div>
+                <div class="bc-vehicle-body">
+                  <h3>Hybrid / Electric</h3>
+                  <p>Eco-friendly rides with modern technology</p>
+                  <ul class="bc-vehicle-specs">
+                    <li><i class="fa-solid fa-user-group"></i> 4–5 Seats</li>
+                    <li><i class="fa-solid fa-snowflake"></i> AC Cooling</li>
+                    <li><i class="fa-solid fa-gears"></i> Auto Drive</li>
+                    <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                  </ul>
+                  <a class="bc-vehicle-cta" href="tel:19252981016">Book On Call</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button class="bc-slider-btn bc-slider-next" id="bcSlideNext" aria-label="Next vehicles"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="bc-slider-dots" id="bcSliderDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bc-section">
+      <div class="bc-container">
+        <header class="bc-section-head">
+          <span class="bc-eyebrow">How It Works</span>
+          <h2>Car Rental Process</h2>
+          <p>Four simple steps to get your perfect rental car</p>
+        </header>
+        <div class="bc-process-grid">
+          <article class="bc-process-card">
+            <div class="bc-process-num">01</div>
+            <div class="bc-process-icon"><i class="fa-solid fa-car-side"></i></div>
+            <h3>Choose a Car</h3>
+            <p>Browse our wide range of vehicles and select the perfect one for your trip.</p>
           </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Los Angeles, CA</h3>
-            <p>Perfect for coastal &amp; city drives</p>
-            <div class="dest-price">Starting at <strong>$30/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
+          <article class="bc-process-card">
+            <div class="bc-process-num">02</div>
+            <div class="bc-process-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h3>Get a Quote</h3>
+            <p>Fill the form and get your best price estimate instantly.</p>
           </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Chicago, IL</h3>
-            <p>Comfortable rides for urban escapes</p>
-            <div class="dest-price">Starting at <strong>$35/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
+          <article class="bc-process-card">
+            <div class="bc-process-num">03</div>
+            <div class="bc-process-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Confirm Booking</h3>
+            <p>Review the quote details and confirm your reservation easily.</p>
           </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Miami, FL</h3>
-            <p>Great for beach &amp; city cruising</p>
-            <div class="dest-price">Starting at <strong>$27/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
-          </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Dallas, TX</h3>
-            <p>Flexible rentals for every trip</p>
-            <div class="dest-price">Starting at <strong>$39/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
-          </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Orlando, FL</h3>
-            <p>Perfect for family adventures</p>
-            <div class="dest-price">Starting at <strong>$35/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
-          </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>Las Vegas, NV</h3>
-            <p>Luxury &amp; performance vehicles</p>
-            <div class="dest-price">Starting at <strong>$29/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
-          </article>
-          <article class="destination-card">
-            <span class="dest-pin"><i class="fa-solid fa-location-dot"></i> Popular Hub</span>
-            <h3>San Francisco, CA</h3>
-            <p>Scenic routes &amp; smooth drives</p>
-            <div class="dest-price">Starting at <strong>$26/day</strong></div>
-            <a href="tel:19252981016"><i class="fa-solid fa-phone"></i> Reserve Now</a>
+          <article class="bc-process-card">
+            <div class="bc-process-num">04</div>
+            <div class="bc-process-icon"><i class="fa-solid fa-key"></i></div>
+            <h3>Enjoy Your Ride</h3>
+            <p>Pick up your car and enjoy a smooth, comfortable journey.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-white">
-      <div class="container">
-        <header class="section-header">
-          <span class="eyebrow">What We Do</span>
-          <h2>Rental Options Designed for Every Trip</h2>
-          <p>Flexible durations, airport pickups, corporate packages, and one-way trips across the country.</p>
-        </header>
-        <div class="values-grid">
-          <article class="value-card">
-            <i class="fa-regular fa-calendar-days"></i>
-            <h3>Daily &amp; Weekly Rentals</h3>
-            <p>Whether you need a vehicle for a couple of days or several weeks, choose durations that match your itinerary.</p>
-          </article>
-          <article class="value-card">
-            <i class="fa-solid fa-plane-arrival"></i>
-            <h3>Airport Car Rentals</h3>
-            <p>Skip the taxi line and pick up your rental right near major airport terminals for a faster start.</p>
-          </article>
-          <article class="value-card">
-            <i class="fa-solid fa-road"></i>
-            <h3>Long-Term Rentals</h3>
-            <p>Ideal for extended vacations, temporary work assignments, or whenever your personal vehicle is unavailable.</p>
-          </article>
-          <article class="value-card">
-            <i class="fa-solid fa-briefcase"></i>
-            <h3>Business &amp; Corporate</h3>
-            <p>Dedicated corporate rental options with priority support tailored for busy professionals.</p>
-          </article>
-          <article class="value-card">
-            <i class="fa-solid fa-gem"></i>
-            <h3>Luxury &amp; Premium</h3>
-            <p>Elevate special events and executive meetings with comfortable, stylish premium vehicles.</p>
-          </article>
-          <article class="value-card">
-            <i class="fa-solid fa-route"></i>
-            <h3>One-Way Rentals</h3>
-            <p>Traveling city-to-city? Pick up your car in one location and drop it off in another with ease.</p>
-          </article>
+    <section class="bc-section bc-section-light">
+      <div class="bc-container bc-about-grid">
+        <div class="bc-about-content">
+          <span class="bc-eyebrow">Who We Are</span>
+          <h2>Your Trusted Source for Affordable <span>Car Rental Deals</span> Across the USA</h2>
+          <p>We are more than just a car rental comparison platform — we are a dedicated team of travel professionals committed to making car rentals simple, transparent, and stress-free.</p>
+          <div class="bc-about-callout">
+            At <strong>www.carrentalbuzz.com</strong>, our mission is to build a trustworthy, customer-focused platform where travelers find great deals with clear pricing and no hidden fees. Whether you need a compact car, SUV, van, or luxury ride, our support team helps match you with reliable options across major US cities and airports.
+          </div>
+          <a class="bc-about-btn" href="about-us.html">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="bc-about-media">
+          <img src="assets/carImgs.jpg" alt="Travelers enjoying a rental car road trip">
         </div>
       </div>
     </section>
 
-    <section class="section section-light">
-      <div class="container">
-        <header class="section-header">
-          <span class="eyebrow">Customer Experiences</span>
-          <h2>Trusted by Drivers Nationwide</h2>
-          <p>From short city trips to long highway drives, travelers rely on CarRentalBuzz for smooth booking assistance.</p>
-        </header>
-        <div class="testimonials-grid">
-          <article class="testimonial-card">
-            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p>"The entire process was seamless. The car was in excellent condition, pickup was fast, and pricing was exactly as promised. I'll definitely book again."</p>
-            <div class="testimonial-author"><strong>Michael T.</strong><span>Chicago &rarr; Milwaukee</span></div>
-          </article>
-          <article class="testimonial-card">
-            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p>"Great value and excellent customer support. The vehicle was clean, comfortable, and perfect for our weekend getaway. Highly recommended!"</p>
-            <div class="testimonial-author"><strong>Emily S.</strong><span>Dallas &rarr; Austin</span></div>
-          </article>
-          <article class="testimonial-card">
-            <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            <p>"Super easy booking and quick drop-off. The car handled beautifully on long drives, and there were no hidden charges at all."</p>
-            <div class="testimonial-author"><strong>Ryan P.</strong><span>San Francisco &rarr; Napa Valley</span></div>
-          </article>
+    <section class="bc-section">
+      <div class="bc-container bc-support-grid">
+        <div class="bc-faq-box">
+          <span class="bc-eyebrow">Need Help?</span>
+          <h2>Frequently Asked Questions</h2>
+          <div class="bc-faq-list">
+            <details open>
+              <summary>1. What documents are required to rent a car?</summary>
+              <p>You'll need a valid driver's license and a major credit or debit card in your name. International travelers may also need a passport and International Driving Permit.</p>
+            </details>
+            <details>
+              <summary>2. What is the minimum age to rent a car?</summary>
+              <p>Generally, the minimum age is 21. Drivers between 21 and 24 may be subject to a young driver fee depending on the vehicle class and provider.</p>
+            </details>
+            <details>
+              <summary>3. Can I reserve a rental car for someone else?</summary>
+              <p>Yes, you can submit an inquiry on someone else's behalf, but the primary driver must present their own valid driver's license and payment card at pickup.</p>
+            </details>
+            <details>
+              <summary>4. How can I get the best car rental deal?</summary>
+              <p>Book in advance, compare vehicle categories, check flexible pickup locations, and call our support team at <a href="tel:19252981016">x-xxx-xxx-xxxx</a> for current availability.</p>
+            </details>
+            <details>
+              <summary>5. What is the cancellation policy for booking a vehicle?</summary>
+              <p>Cancellation terms depend on the selected rate type. Free-cancellation windows apply to eligible pay-at-pickup bookings; see our <a href="refund-policy.html">Refund Policy</a> for full details.</p>
+            </details>
+          </div>
         </div>
+
+        <aside class="bc-contact-card">
+          <span class="bc-contact-pill">Contact Us</span>
+          <h2>Simple, Transparent &amp; Personalized</h2>
+          <p>Reach out to our team for vehicle availability, custom quotes, or assistance with your US car rental inquiry.</p>
+          <div class="bc-contact-row">
+            <small>Address</small>
+            <strong>[Registered company name]
+[Full registered street address, city, postcode, country]</strong>
+          </div>
+          <div class="bc-contact-row">
+            <small>Phone</small>
+            <a href="tel:19252981016">x-xxx-xxx-xxxx</a>
+          </div>
+          <div class="bc-contact-row">
+            <small>Email</small>
+            <a href="mailto:support@carrenttel.com">support@carrenttel.com</a>
+          </div>
+          <div class="bc-contact-row">
+            <small>Website</small>
+            <a href="index.html">www.carrentalbuzz.com</a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
+  <footer class="bc-footer">
+    <div class="bc-container">
+      <div class="bc-footer-grid">
+        <div class="bc-footer-brand">
           <img src="assets/logoFooter.png" alt="CarRentalBuzz">
           <p>Simple, transparent and personalized car rental solutions across the USA.</p>
-          <div class="footer-contact-info">
-            <div><i class="fa-solid fa-location-dot"></i><span>4 shorecrest drive, Tomsriver, New Jersey 08753</span></div>
+          <div class="bc-footer-meta">
+            <div><i class="fa-solid fa-location-dot"></i><span>[Registered company name]
+[Full registered street address, city, postcode, country]</span></div>
             <div><i class="fa-regular fa-clock"></i><span>Hours: 8:00 – 17:00, Mon – Sat</span></div>
-            <div><i class="fa-regular fa-envelope"></i><a href="mailto:support@carrentalbuzz.com">support@carrentalbuzz.com</a></div>
+            <div><i class="fa-regular fa-envelope"></i><a href="mailto:support@carrenttel.com">support@carrenttel.com</a></div>
           </div>
         </div>
+
         <div>
           <h3>Help</h3>
-          <ul class="footer-links">
+          <ul class="bc-footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about-us.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="vehicles.html">Vehicles</a></li>
             <li><a href="contact-us.html">Contact Us</a></li>
             <li><a href="disclaimer.html">Disclaimer</a></li>
             <li><a href="sitemap.html">SiteMap</a></li>
           </ul>
         </div>
+
         <div>
           <h3>Legal</h3>
-          <ul class="footer-links">
+          <ul class="bc-footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
             <li><a href="refund-policy.html">Refund Policy</a></li>
@@ -237,23 +508,34 @@
             <li><a href="data-protection.html">Data Protection Policy</a></li>
           </ul>
         </div>
+
         <div>
           <h3>Need Help? Call Us</h3>
-          <a class="footer-call" href="tel:19252981016">
-            <i class="fa-solid fa-phone"></i>
-            <span>1-925-298-1016</span>
+          <a class="bc-footer-call" href="tel:19252981016">
+            <i class="fa-solid fa-headset"></i>
+            <span>x-xxx-xxx-xxxx</span>
           </a>
-          <p class="footer-call-note">Available Mon – Sat, 8AM to 5PM</p>
+          <div class="bc-trust-badges">
+            <span class="bc-badge-pill"><i class="fa-solid fa-shield-halved"></i> Safe &amp; Secure</span>
+            <span class="bc-badge-pill"><i class="fa-solid fa-circle-check"></i> Verified Support</span>
+          </div>
+          <div class="bc-pay-badges">
+            <span class="bc-pay-pill">VISA</span>
+            <span class="bc-pay-pill">MASTERCARD</span>
+            <span class="bc-pay-pill">DISCOVER</span>
+            <span class="bc-pay-pill">AMEX</span>
+          </div>
         </div>
       </div>
 
-      <div class="footer-disclaimer">
-        <p><strong>carrentalbuzz.com</strong> is a trusted car rental booking support platform, with its principal business office located at 4 shorecrest drive, Tomsriver, New Jersey 08753. We are an independent travel assistance and car rental booking support platform. We are not a direct car rental provider, fleet owner, or the official representative, partner, or agent of any airline, car rental company, hotel chain, or travel brand unless expressly stated. All third-party trademarks, logos, trade names, and brand names displayed on this website are the property of their respective owners and are used solely for identification and descriptive purposes. Their use does not imply any affiliation, sponsorship, endorsement, or partnership with CarRentalBuzz. Submitting an inquiry or booking request through this website does not guarantee vehicle availability, pricing, reservation confirmation, or the provision of any travel-related service. Availability, rates, and service details are subject to change and may vary depending on the applicable service provider. By accessing or using this website, you acknowledge and agree to our <a href="terms-and-conditions.html">Terms &amp; Conditions</a>, <a href="privacy-policy.html">Privacy Policy</a>, and any applicable service disclosures. For customer support or business inquiries, please use the contact information provided on this website.</p>
+      <div class="bc-footer-disclaimer">
+        <p><strong>carrentalbuzz.com</strong> is a trusted car rental booking support platform, with its principal business office located at [Registered company name]
+[Full registered street address, city, postcode, country]. We are an independent travel assistance and car rental booking support platform. We are not a direct car rental provider, fleet owner, or the official representative, partner, or agent of any airline, car rental company, hotel chain, or travel brand unless expressly stated. All third-party trademarks, logos, trade names, and brand names displayed on this website are the property of their respective owners and are used solely for identification and descriptive purposes. Their use does not imply any affiliation, sponsorship, endorsement, or partnership with CarRentalBuzz. Submitting an inquiry or booking request through this website does not guarantee vehicle availability, pricing, reservation confirmation, or the provision of any travel-related service. Availability, rates, and service details are subject to change and may vary depending on the applicable service provider. By accessing or using this website, you acknowledge and agree to our <a href="terms-and-conditions.html">Terms &amp; Conditions</a>, <a href="privacy-policy.html">Privacy Policy</a>, and any applicable service disclosures. For customer support or business inquiries, please use the contact information provided on this website.</p>
       </div>
 
-      <div class="footer-bottom">
+      <div class="bc-footer-bottom">
         <span>© 2026 CarRentalBuzz Inc. All rights reserved.</span>
-        <div class="footer-bottom-links">
+        <div class="bc-footer-bottom-links">
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
           <a href="cookie-policy.html">Cookie Policy</a>
@@ -261,6 +543,92 @@
       </div>
     </div>
   </footer>
-  <script src="script.js"></script>
+
+  <script>
+    (() => {
+      const menuButton = document.getElementById("menuButton");
+      const navLinks = document.getElementById("navLinks");
+      if (menuButton && navLinks) {
+        menuButton.addEventListener("click", () => {
+          const open = navLinks.classList.toggle("open");
+          menuButton.setAttribute("aria-expanded", String(open));
+        });
+        navLinks.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      const bookingForm = document.getElementById("bcBookingForm");
+      const feedback = document.getElementById("bcFormFeedback");
+      if (bookingForm && feedback) {
+        bookingForm.addEventListener("submit", (event) => {
+          event.preventDefault();
+          feedback.hidden = false;
+          window.location.href = "tel:19252981016";
+        });
+      }
+
+      const track = document.getElementById("bcSliderTrack");
+      const dotsWrap = document.getElementById("bcSliderDots");
+      const prevBtn = document.getElementById("bcSlidePrev");
+      const nextBtn = document.getElementById("bcSlideNext");
+      if (!track || !dotsWrap || !prevBtn || !nextBtn) return;
+
+      const cards = Array.from(track.children);
+      let index = 0;
+
+      function getPerView() {
+        if (window.innerWidth <= 640) return 1;
+        if (window.innerWidth <= 1024) return 2;
+        return 3;
+      }
+
+      function getMaxIndex() {
+        return Math.max(0, cards.length - getPerView());
+      }
+
+      function renderDots() {
+        const count = getMaxIndex() + 1;
+        dotsWrap.innerHTML = "";
+        for (let i = 0; i < count; i++) {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "bc-slider-dot" + (i === index ? " active" : "");
+          dot.setAttribute("aria-label", "Vehicle slide " + (i + 1));
+          dot.addEventListener("click", () => {
+            index = i;
+            updateSlider();
+          });
+          dotsWrap.appendChild(dot);
+        }
+      }
+
+      function updateSlider() {
+        const maxIdx = getMaxIndex();
+        if (index > maxIdx) index = maxIdx;
+        if (index < 0) index = 0;
+        const cardWidth = cards[0].getBoundingClientRect().width;
+        const gap = 20;
+        track.style.transform = `translateX(-${index * (cardWidth + gap)}px)`;
+        renderDots();
+      }
+
+      prevBtn.addEventListener("click", () => {
+        index = index <= 0 ? getMaxIndex() : index - 1;
+        updateSlider();
+      });
+
+      nextBtn.addEventListener("click", () => {
+        index = index >= getMaxIndex() ? 0 : index + 1;
+        updateSlider();
+      });
+
+      window.addEventListener("resize", updateSlider);
+      updateSlider();
+    })();
+  </script>
 </body>
 </html>
